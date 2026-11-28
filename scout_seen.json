@@ -11,23 +11,11 @@
     "tier": "HOA_HONG_CAO",
     "vertical_or_category": "AI receptionist SaaS (30% hoa hong dinh ky tron doi, EST ~$104/don theo gia goi re nhat $29/mo)"
   },
-  "Clipnote": {
-    "first_reported": "2026-09-28",
-    "last_reported": "2026-09-28",
-    "tier": "WATCH",
-    "vertical_or_category": "AI notepad / persistent AI conversation memory"
-  },
   "CodeRabbit": {
     "first_reported": "2026-10-20",
     "last_reported": "2026-10-20",
     "tier": "WATCH",
     "vertical_or_category": "AI code review / AI coding tool"
-  },
-  "Cuey": {
-    "first_reported": "2026-09-29",
-    "last_reported": "2026-09-29",
-    "tier": "WATCH",
-    "vertical_or_category": "AI tools (browser extension / model comparison)"
   },
   "CustomGPT.ai": {
     "first_reported": "2026-10-31",
@@ -58,12 +46,6 @@
     "last_reported": "2026-09-30",
     "tier": "WATCH",
     "vertical_or_category": "AI music generation (Suno competitor)"
-  },
-  "Harmony": {
-    "first_reported": "2026-09-29",
-    "last_reported": "2026-09-29",
-    "tier": "WATCH",
-    "vertical_or_category": "AI agent (IT/HR/ESM automation cho doanh nghiệp)"
   },
   "Higgsfield AI": {
     "first_reported": "2026-10-22",
@@ -106,6 +88,12 @@
     "last_reported": "2026-10-04",
     "tier": "WATCH",
     "vertical_or_category": "AI agent (tuyen dung tu dong end-to-end)"
+  },
+  "OpenOwl": {
+    "first_reported": "2026-11-29",
+    "last_reported": "2026-11-29",
+    "tier": "WATCH",
+    "vertical_or_category": "AI tools - desktop automation (MCP)"
   },
   "PixVerse R2": {
     "first_reported": "2026-09-26",
