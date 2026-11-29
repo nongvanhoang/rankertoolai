@@ -30,6 +30,8 @@
 - [Pictory Review](https://rankertoolai.com/review/pictory/): Turning text into video.
 - [GearUP Booster Review](https://rankertoolai.com/review/gearup-booster/): Game network booster: what it does, safety, supported games.
 - [GearUP Booster Pricing](https://rankertoolai.com/pricing/gearup-booster/): Is GearUP Booster free, every plan, and refund rules by region.
+- [GearUP Booster Alternatives](https://rankertoolai.com/alternatives/gearup-booster/): Other game boosters and VPN-style tools compared on price and trial.
+- [Merlin AI Pricing](https://rankertoolai.com/pricing/merlin-ai/): Is Merlin AI free, Pro and Teams prices, yearly cost, and current coupon.
 - [Jasper Review](https://rankertoolai.com/review/jasper/): AI marketing writing.
 
 ## Comparisons
@@ -37,10 +39,14 @@
 - [ChatGPT vs Gemini](https://rankertoolai.com/compare/chatgpt-vs-gemini/)
 - [Dropmagic vs PagePilot](https://rankertoolai.com/compare/dropmagic-vs-pagepilot/)
 - [ElevenLabs vs Murf](https://rankertoolai.com/compare/elevenlabs-vs-murf/)
+- [Snov.io vs Hunter](https://rankertoolai.com/compare/snov-io-vs-hunter/): Cost per 1,000 email credits and what each plan includes.
+- [Joiin vs Reach Reporting](https://rankertoolai.com/compare/joiin-vs-reach-reporting/): Consolidation software prices for 1, 2 and 10 companies.
 
 ## Guides
 - [AI Tools Pricing Comparison](https://rankertoolai.com/blog/ai-tools-pricing-comparison-2026/): What popular AI tools cost.
 - [How to Get ChatGPT to Recommend Your Brand](https://rankertoolai.com/blog/how-to-get-chatgpt-to-recommend-your-brand/): A guide to visibility in AI answers.
+- [How to Consolidate Xero and QuickBooks Together](https://rankertoolai.com/blog/how-to-consolidate-xero-and-quickbooks-together/): Combining companies on two accounting systems, with an Excel method and software costs.
+- [Intercompany Eliminations Explained](https://rankertoolai.com/blog/intercompany-eliminations-explained/): What to eliminate when consolidating group accounts, with worked examples.
 
 ## About
 - [About RankerToolAI](https://rankertoolai.com/about/): Who runs the site and why.
