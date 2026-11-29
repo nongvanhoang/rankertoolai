@@ -11,6 +11,12 @@
     "tier": "HOA_HONG_CAO",
     "vertical_or_category": "AI receptionist SaaS (30% hoa hong dinh ky tron doi, EST ~$104/don theo gia goi re nhat $29/mo)"
   },
+  "Beautiful.ai": {
+    "first_reported": "2026-11-30",
+    "last_reported": "2026-11-30",
+    "tier": "HOA_HONG_CAO",
+    "vertical_or_category": "AI/SaaS - trinh chieu (presentation)"
+  },
   "CodeRabbit": {
     "first_reported": "2026-10-20",
     "last_reported": "2026-10-20",
@@ -40,12 +46,6 @@
     "last_reported": "2026-11-19",
     "tier": "WATCH",
     "vertical_or_category": "AI SaaS affiliate"
-  },
-  "HappyShrimp (Alibaba AI music generator)": {
-    "first_reported": "2026-09-30",
-    "last_reported": "2026-09-30",
-    "tier": "WATCH",
-    "vertical_or_category": "AI music generation (Suno competitor)"
   },
   "Higgsfield AI": {
     "first_reported": "2026-10-22",
