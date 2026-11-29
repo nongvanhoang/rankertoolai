@@ -33,6 +33,7 @@
 - [GearUP Booster Alternatives](https://rankertoolai.com/alternatives/gearup-booster/): Other game boosters and VPN-style tools compared on price and trial.
 - [Merlin AI Pricing](https://rankertoolai.com/pricing/merlin-ai/): Is Merlin AI free, Pro and Teams prices, yearly cost, and current coupon.
 - [Jasper Review](https://rankertoolai.com/review/jasper/): AI marketing writing.
+- [SharpAPI Review](https://rankertoolai.com/review/sharpapi/): AI API endpoints that return JSON, with results from 19 real jobs on the trial.
 
 ## Comparisons
 - [HeyGen vs Synthesia](https://rankertoolai.com/compare/heygen-vs-synthesia/)
