@@ -95,12 +95,6 @@
     "tier": "WATCH",
     "vertical_or_category": "AI tools - desktop automation (MCP)"
   },
-  "PixVerse R2": {
-    "first_reported": "2026-09-26",
-    "last_reported": "2026-10-01",
-    "tier": "HOT",
-    "vertical_or_category": "AI video generation (real-time world model)"
-  },
   "RankSpot": {
     "first_reported": "2026-10-02",
     "last_reported": "2026-10-02",
@@ -148,18 +142,6 @@
     "last_reported": "2026-11-21",
     "tier": "WATCH",
     "vertical_or_category": "AI/SaaS dev tools"
-  },
-  "Sider Omni Sidebar": {
-    "first_reported": "2026-09-20",
-    "last_reported": "2026-10-01",
-    "tier": "HOT",
-    "vertical_or_category": "AI agent sidebar for every Mac app (screen-aware assistant)"
-  },
-  "Sourclip 2.0": {
-    "first_reported": "2026-09-16",
-    "last_reported": "2026-10-01",
-    "tier": "HOT",
-    "vertical_or_category": "AI research/productivity Chrome extension for Gemini Notebook/NotebookLM"
   },
   "Viktor (AI coworker / Dub affiliate)": {
     "first_reported": "2026-10-28",
