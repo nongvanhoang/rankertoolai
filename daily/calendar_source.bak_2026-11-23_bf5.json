@@ -1,0 +1,1258 @@
+[
+ {
+  "date": "2026-10-13",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "task",
+    "title": "Tải file CSV Pinterest (7 video, tự đăng 13→19/10)",
+    "ch": "Pinterest",
+    "file": "pinterest_reels_batch_1.csv"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-14",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "SilkSilky · kiểu mở đầu A",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_silksilky_v2"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Synthesia · kiểu mở đầu A",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "synthesia_reel_v4"
+   },
+   {
+    "site": "rta",
+    "kind": "post",
+    "title": "Synthesia · Pinterest",
+    "ch": "Pinterest",
+    "file": "synthesia_reel_v4"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-15",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Friendship Lamps · kiểu mở đầu A",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_friendshiplamps_v2"
+   },
+   {
+    "site": "rn",
+    "kind": "post",
+    "title": "SilkSilky · kênh phụ",
+    "ch": "Facebook Reels · Threads · X",
+    "file": "rankernest_silksilky_v2"
+   },
+   {
+    "site": "rta",
+    "kind": "post",
+    "title": "Synthesia · kênh phụ",
+    "ch": "Facebook Reels · Threads · X",
+    "file": "synthesia_reel_v4"
+   },
+   {
+    "site": "rta",
+    "kind": "post",
+    "title": "Synthesia · LinkedIn",
+    "ch": "LinkedIn (20h–22h)",
+    "file": "synthesia_reel_v4"
+   },
+   {
+    "site": "rn",
+    "kind": "email",
+    "title": "Bản tin: SilkSilky (sale hết 22/10)",
+    "ch": "Email Brevo (list #3)"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-16",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Honiture X7 · kiểu mở đầu A",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_honiture-x7_v2"
+   },
+   {
+    "site": "rn",
+    "kind": "post",
+    "title": "Friendship Lamps · kênh phụ",
+    "ch": "Facebook Reels · Threads · X",
+    "file": "rankernest_friendshiplamps_v2"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-17",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "SilkSilky · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_silksilky_v2_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Synthesia · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "synthesia_reel_v4_hb"
+   },
+   {
+    "site": "rn",
+    "kind": "post",
+    "title": "Honiture X7 · kênh phụ",
+    "ch": "Facebook Reels · Threads · X",
+    "file": "rankernest_honiture-x7_v2"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-18",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc EK01 Plus · kiểu mở đầu A",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_protoarc-ek01-plus_v3"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Synthesia nhiều ngôn ngữ · kiểu mở đầu A",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "synthesia_lang_reel_v1"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-19",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "SwitchBot S20 · kiểu mở đầu A",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_switchbot-s20_v2"
+   },
+   {
+    "site": "rn",
+    "kind": "post",
+    "title": "ProtoArc EK01 Plus · kênh phụ",
+    "ch": "Facebook Reels · Threads · X",
+    "file": "rankernest_protoarc-ek01-plus_v3"
+   },
+   {
+    "site": "both",
+    "kind": "check",
+    "title": "Kiểm giá + mã giảm giá trước khi đăng lại video cũ",
+    "ch": "Trang review"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-20",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "SilkSilky · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_silksilky_v2_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Synthesia · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "synthesia_reel_v4_hc"
+   },
+   {
+    "site": "rn",
+    "kind": "post",
+    "title": "SwitchBot S20 · kênh phụ",
+    "ch": "Facebook Reels · Threads · X",
+    "file": "rankernest_switchbot-s20_v2"
+   },
+   {
+    "site": "rn",
+    "kind": "post",
+    "title": "ProtoArc EK01 Plus · LinkedIn",
+    "ch": "LinkedIn (20h–22h)",
+    "file": "rankernest_protoarc-ek01-plus_v3"
+   },
+   {
+    "site": "rta",
+    "kind": "email",
+    "title": "Bản tin: Tool of the week: Synthesia",
+    "ch": "Email Brevo (list #5)"
+   },
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc Top 3 · 3 món góc làm việc",
+    "ch": "Pinterest · Facebook Reels · LinkedIn",
+    "file": "rankernest_protoarc-top3_v1",
+    "note": "⏸ Chỉ đăng khi EC200 có hàng lại (bot kiểm giá báo)."
+   }
+  ]
+ },
+ {
+  "date": "2026-10-21",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc XK01 · kiểu mở đầu A",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_protoarc-xk01_v2"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Synthesia nhiều ngôn ngữ · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "synthesia_lang_reel_v1_hb"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-22",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc EC200 · kiểu mở đầu A",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_protoarc-ec200_v2",
+    "note": "⏸ Tạm hoãn: EC200 hết hàng trên ProtoArc.com (13/10). Đăng khi bot kiểm giá báo có hàng lại."
+   },
+   {
+    "site": "rn",
+    "kind": "post",
+    "title": "ProtoArc XK01 · kênh phụ",
+    "ch": "Facebook Reels · Threads · X",
+    "file": "rankernest_protoarc-xk01_v2"
+   },
+   {
+    "site": "rn",
+    "kind": "post",
+    "title": "ProtoArc XK01 · LinkedIn",
+    "ch": "LinkedIn (20h–22h)",
+    "file": "rankernest_protoarc-xk01_v2"
+   },
+   {
+    "site": "rn",
+    "kind": "email",
+    "title": "Bản tin: Friendship Lamps (quà tặng)",
+    "ch": "Email Brevo (list #3)"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "MentionAgent · tìm backlink, viết sẵn thư mời",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "mentionagent_reel_v1"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-23",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Friendship Lamps · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_friendshiplamps_v2_hb"
+   },
+   {
+    "site": "rn",
+    "kind": "post",
+    "title": "ProtoArc EC200 · kênh phụ",
+    "ch": "Facebook Reels · Threads · X",
+    "file": "rankernest_protoarc-ec200_v2",
+    "note": "⏸ Tạm hoãn: EC200 hết hàng."
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Dropmagic · 1 link thành trang Shopify",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "dropmagic_reel_v1"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-24",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Honiture X7 · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_honiture-x7_v2_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Synthesia nhiều ngôn ngữ · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "synthesia_lang_reel_v1_hc"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-25",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc EK01 Plus · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_protoarc-ek01-plus_v3_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Joiin · công cụ tính chi phí gộp báo cáo",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "joiin_calc_reel_v1"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-26",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "SwitchBot S20 · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_switchbot-s20_v2_hb"
+   },
+   {
+    "site": "both",
+    "kind": "check",
+    "title": "Kiểm giá + mã giảm giá trước khi đăng lại video cũ",
+    "ch": "Trang review"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Joiin · file Excel gộp báo cáo miễn phí",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "joiin_template_reel_v2"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Joiin · POV cuối tháng (giọng AI)",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "joiin_voice_reel_b_v1",
+    "note": "TikTok/YouTube: bật nhãn nội dung AI (giọng đọc AI)."
+   }
+  ]
+ },
+ {
+  "date": "2026-10-27",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc XK01 · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_protoarc-xk01_v2_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "email",
+    "title": "Bản tin: Tool of the week (video mới)",
+    "ch": "Email Brevo (list #5)"
+   },
+   {
+    "site": "both",
+    "kind": "check",
+    "title": "Nhờ Claude xem kết quả kiểu mở đầu (tuần 1–2)",
+    "ch": "GA4 theo utm_content"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Joiin · 3 lỗi gộp báo cáo Excel (giọng AI)",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "joiin_voice_reel_c_v1",
+    "note": "TikTok/YouTube: bật nhãn nội dung AI (giọng đọc AI)."
+   }
+  ]
+ },
+ {
+  "date": "2026-10-28",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc EC200 · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_protoarc-ec200_v2_hb",
+    "note": "⏸ Tạm hoãn: EC200 hết hàng."
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Dropmagic · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "dropmagic_reel_v1_hb"
+   }
+  ]
+ },
+ {
+  "date": "2026-10-29",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Friendship Lamps · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_friendshiplamps_v2_hc"
+   },
+   {
+    "site": "rn",
+    "kind": "email",
+    "title": "Bản tin: Góc bàn làm việc: EK01 Plus, XK01, EC200",
+    "ch": "Email Brevo (list #3)",
+    "note": "⏸ Tạm hoãn: EC200 hết hàng."
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Joiin · $805 vs $174 (giọng AI)",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "joiin_voice_reel_a_v1",
+    "note": "TikTok/YouTube: bật nhãn nội dung AI (giọng đọc AI)."
+   }
+  ]
+ },
+ {
+  "date": "2026-10-30",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Honiture X7 · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_honiture-x7_v2_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "MentionAgent · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "mentionagent_reel_v1_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "LLM Pulse · ChatGPT có nhắc web mình không? (giọng AI)",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "llmpulse_reel_1_v1",
+    "note": "TikTok/YouTube: bật nhãn nội dung AI (giọng đọc AI). LLM Pulse CẤM quảng cáo trả phí: KHÔNG bấm Quảng bá/Boost."
+   }
+  ]
+ },
+ {
+  "date": "2026-10-31",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc EK01 Plus · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_protoarc-ek01-plus_v3_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Joiin · công cụ tính chi phí · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "joiin_calc_reel_v1_hb"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-01",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "SwitchBot S20 · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_switchbot-s20_v2_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Joiin · file Excel miễn phí · kiểu mở đầu B",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "joiin_template_reel_v2_hb"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-02",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc XK01 · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_protoarc-xk01_v2_hc"
+   },
+   {
+    "site": "both",
+    "kind": "check",
+    "title": "Kiểm giá + mã giảm giá trước khi đăng lại video cũ",
+    "ch": "Trang review"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Dropmagic · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "dropmagic_reel_v1_hc"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-03",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc EC200 · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "rankernest_protoarc-ec200_v2_hc",
+    "note": "⏸ Tạm hoãn: EC200 hết hàng."
+   },
+   {
+    "site": "rta",
+    "kind": "email",
+    "title": "Bản tin: Tool of the week (video mới)",
+    "ch": "Email Brevo (list #5)"
+   },
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà theo ngân sách $22 → $800",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-budget_v1"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "MentionAgent · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "mentionagent_reel_v1_hc"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-04",
+  "items": [
+   {
+    "site": "both",
+    "kind": "check",
+    "title": "Chốt kiểu mở đầu thắng của từng sản phẩm",
+    "ch": "GA4 + lượt xem"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Joiin · công cụ tính chi phí · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "joiin_calc_reel_v1_hc"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "email",
+    "title": "Bản tin: Máy hút bụi: Honiture X7, SwitchBot S20",
+    "ch": "Email Brevo (list #3)"
+   },
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Friendship Lamps · đăng lại kiểu thắng",
+    "ch": "Pinterest · Facebook Reels",
+    "file": "rankernest_friendshiplamps_v2 (bản thắng)"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Joiin · file Excel miễn phí · kiểu mở đầu C",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "joiin_template_reel_v2_hc"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-06",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Honiture X7 · đăng lại kiểu thắng",
+    "ch": "Pinterest · Facebook Reels",
+    "file": "rankernest_honiture-x7_v2 (bản thắng)"
+   },
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "3 món quà dưới $100",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-under100_v1"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-07",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc EK01 Plus · đăng lại kiểu thắng",
+    "ch": "Pinterest · Facebook Reels",
+    "file": "rankernest_protoarc-ek01-plus_v3 (bản thắng)"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-08",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "SwitchBot S20 · đăng lại kiểu thắng",
+    "ch": "Pinterest · Facebook Reels",
+    "file": "rankernest_switchbot-s20_v2 (bản thắng)"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-09",
+  "items": [
+   {
+    "site": "both",
+    "kind": "check",
+    "title": "Kiểm giá + mã giảm giá trước khi đăng lại video cũ",
+    "ch": "Trang review"
+   },
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc XK01 · đăng lại kiểu thắng",
+    "ch": "Pinterest · Facebook Reels",
+    "file": "rankernest_protoarc-xk01_v2 (bản thắng)"
+   },
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà cho người làm việc ở nhà",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-wfh_v1"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-10",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "email",
+    "title": "Bản tin: Tool of the week (video mới)",
+    "ch": "Email Brevo (list #5)"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "synthesia_syren_reel_v1",
+    "title": "Synthesia · 5 câu thành 1 video",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   },
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "ProtoArc EC200 · đăng lại kiểu thắng",
+    "ch": "Pinterest · Facebook Reels",
+    "file": "rankernest_protoarc-ec200_v2 (bản thắng)",
+    "note": "⏸ Tạm hoãn: EC200 hết hàng."
+   }
+  ]
+ },
+ {
+  "date": "2026-11-11",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "todo",
+    "title": "Video “Top 3” (vd: 3 bàn phím cho WFH)",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "note": "Nhắn Claude ghép từ ảnh có sẵn."
+   },
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà cho người ghét dọn nhà",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-cleaning_v1"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-12",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "email",
+    "title": "Bản tin: Kiểu mở đầu thắng của tháng",
+    "ch": "Email Brevo (list #3)"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "synthesia_raw_reel_v1",
+    "title": "Synthesia · video AI nguyên bản",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "file": "rankernest_silksilky-bf_v1",
+    "title": "SilkSilky Black Friday · motion (hết 23/11)",
+    "ch": "Tất cả kênh"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-14",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "pictory_bf_reel_v1",
+    "title": "Pictory Black Friday · motion (hết 2/12)",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-15",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà thiết thực (Rexing) · kiểu A",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-practical_v1"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "GearUP · miễn phí không? Giá trước khi trả tiền",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "gearup_price_reel_v1"
+   },
+   {
+    "site": "rta",
+    "kind": "task",
+    "title": "YouTube bản DÀI (1:46): gearup_price_youtube_v1.mp4 · tiêu đề + mô tả trong RankerToolAI/tu_lieu_review/gearup/DANG_VIDEO_GEARUP.md · gửi Claude link YouTube",
+    "ch": "YouTube"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-16",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "synthesia_freetest_reel_v1",
+    "title": "Synthesia · tài khoản miễn phí có gì",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà theo ngân sách · kiểu B",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-budget_v1_hb"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-18",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "nordpass_bf_reel_v1",
+    "title": "NordPass Black Friday · motion (hết 9/12)",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Black Friday: 3 điều cần kiểm tra · kiểu A",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_bf-checks_v1"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-20",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "wispr_granola_reel_v1",
+    "title": "Wispr Flow · đổi từ Granola · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   },
+   {
+    "site": "rta",
+    "kind": "todo",
+    "title": "Thêm bài chữ ElevenLabs Black Friday ($1 tháng đầu) lên X / LinkedIn",
+    "ch": "",
+    "note": "Chép: \"ElevenLabs Black Friday: Starter is $1 for the first month (then $6), Creator $11 for the first month (then $22). No code, until Dec 1. Prices checked Nov 18: https://rankertoolai.com/pricing/elevenlabs/\" (ElevenLabs đang trả hoa hồng 30% đến ~18/12.)"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-21",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà thiết thực (Rexing) · kiểu B",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-practical_v1_hb"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-22",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "todo",
+    "title": "Merlin: sửa chú thích reel, thêm deal Black Friday BF2",
+    "ch": "",
+    "note": "Thêm dòng cuối chú thích: \"Black Friday: Merlin has a $24/year plan (about $2/month, with ads) using code BF2, until about Dec 1. Details: https://rankertoolai.com/review/merlin-ai/\" Mã MERLIN20 trong video vẫn để nguyên (cho gói Pro thường)."
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "merlin_code_reel_v1",
+    "title": "Merlin AI · code MERLIN20 · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-23",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "todo",
+    "title": "Tuần Black Friday: kiểm giá trước khi đăng mỗi ngày",
+    "ch": "",
+    "note": "Giá đổi liên tục trong tuần này. Bot kiểm giá thứ Hai; nếu thấy hãng giảm sâu hơn giá trong video, nhắn Claude làm video giá mới."
+   },
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Black Friday: 3 điều cần kiểm tra · kiểu B",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_bf-checks_v1_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "insightful_reel_v1",
+    "title": "Insightful · team analytics · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "joiin_voice_reel_b_v1_r2",
+    "title": "Joiin · POV cuối tháng (đăng lại)",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "3 món quà dưới $100 · kiểu B",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-under100_v1_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "viktor_reel_v1",
+    "title": "Viktor · AI employee · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "joiin_voice_reel_c_v1_r2",
+    "title": "Joiin · 3 lỗi Excel (đăng lại)",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   },
+   {
+    "site": "rta",
+    "kind": "todo",
+    "title": "Bài chữ \"AI Black Friday deals còn chạy\" lên X / LinkedIn",
+    "ch": "",
+    "note": "Chép: \"AI tool Black Friday deals that are actually live: Merlin $24/year (code BF2), ElevenLabs $1 first month, Pictory 50% off (BLACKFRIYAYY50), NordPass up to 58% off. Tracker: https://rankertoolai.com/deals/black-friday-ai-tools-2026/\" Kiểm lại giá sáng hôm đăng."
+   }
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà cho người làm việc ở nhà · kiểu B",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-wfh_v1_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "higgsfield_reel_v1",
+    "title": "Higgsfield AI · 1 plan · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "bf_still_live_reel_v1",
+    "title": "Black Friday · deal còn chạy (Pictory 50%, NordPass 58%)",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-29",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Black Friday: 3 điều cần kiểm tra · kiểu C",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_bf-checks_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "cliptalk_reel_v1",
+    "title": "ClipTalk · AI video editor · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-11-30",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "pictory_bf_reel_v1_r2",
+    "title": "Cyber Monday · Pictory 50% (đăng lại, hết 2/12)",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-01",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà cho người ghét dọn nhà · kiểu B",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-cleaning_v1_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "handoff_reel_v1",
+    "title": "Handoff AI · contractors · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "nordpass_bf_reel_v1_r2",
+    "title": "NordPass Black Friday · tuần cuối (đăng lại, hết 9/12)",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà theo ngân sách · kiểu C",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-budget_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "answerthis_reel_v1",
+    "title": "AnswerThis · research · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Dropmagic · kiểu mở đầu D (Save this)",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "dropmagic_reel_v1_hd",
+    "note": "Thử kiểu mở đầu \"Save this\" (dạng đáng lưu lại). So với A/B/C trong báo cáo thứ Hai."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà thiết thực (Rexing) · kiểu C",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-practical_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "writehuman_reel_v1",
+    "title": "WriteHuman · humanizer · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Joiin máy tính chi phí · kiểu mở đầu D (Save this)",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "joiin_calc_reel_v1_hd",
+    "note": "Thử kiểu mở đầu \"Save this\" (dạng đáng lưu lại). So với A/B/C trong báo cáo thứ Hai."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "3 món quà dưới $100 · kiểu C",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-under100_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "insightful_vs_mera_reel_v1",
+    "title": "Insightful vs Mera Work · $8 vs $3 · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "title": "Joiin mẫu Excel · kiểu mở đầu D (Save this)",
+    "ch": "Instagram · YouTube Shorts · TikTok",
+    "file": "joiin_template_reel_v2_hd",
+    "note": "Thử kiểu mở đầu \"Save this\" (dạng đáng lưu lại). So với A/B/C trong báo cáo thứ Hai."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà cho người làm việc ở nhà · kiểu C",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-wfh_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "leave_tools_reel_v1",
+    "title": "Leave tools · Leavo $2.50 · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "file": "rankernest_dermsilk_v1",
+    "title": "DermSilk · is it legit? · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "title": "Quà cho người ghét dọn nhà · kiểu C",
+    "ch": "Tất cả kênh",
+    "file": "rankernest_gifts-cleaning_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "invoicing_tools_reel_v1",
+    "title": "Invoicing tools · Billing Now $9.99 · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "todo",
+    "title": "Video RankerToolAI mới",
+    "ch": "",
+    "note": "Chờ anh quay màn hình MentionAgent/Dropmagic (KICH_BAN_QUAY_3_VIDEO_RTA.txt)."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "file": "rankernest_rexing-code_v1",
+    "title": "Rexing RANKERNEST10 · motion (chỉ đăng khi rankernest.com/dashcam mở được)",
+    "ch": "Tất cả kênh"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "todo",
+    "title": "Từ tuần này: hỏi hạn giao Giáng sinh của từng hãng",
+    "ch": "",
+    "note": "Không hứa \"giao kịp Giáng sinh\" khi chưa xem hạn giao trên web hãng."
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "items": [
+   {
+    "site": "rta",
+    "kind": "todo",
+    "title": "Video RankerToolAI mới",
+    "ch": "",
+    "note": "Chờ anh quay màn hình MentionAgent/Dropmagic (KICH_BAN_QUAY_3_VIDEO_RTA.txt)."
+   }
+  ]
+ }
+]

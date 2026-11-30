@@ -148,11 +148,17 @@ if (sRules) {
 
 // cta
 html.push(clip(sCta, "", [
+  s.brand === "rta" ? `<img class="lockup" src="logo_rta_lockup.png" alt="" />` : "",
   s.cta.logo ? `<div class="brand"><img src="logo.svg" alt="" /><span>${s.cta.logo}</span></div>` : "",
   `<div class="cta">${s.cta.text}</div>`,
   `<div class="url">${s.cta.url}</div>`,
   `<div class="disclose">${s.cta.disclose}</div>`,
 ].filter(Boolean).join("\n")));
+// RankerToolAI: same logo as the site header (logo B, 2026-11-21) on every reel: small in the corner, large on the end card
+if (s.brand === "rta") {
+  fs.copyFileSync(path.join(__dirname, "logo_rta_lockup.png"), path.join(outDir, "logo_rta_lockup.png"));
+  js.push(`tl.fromTo("#cta .lockup", inUp, shown, ${at(sCta, 0.05)});`);
+}
 if (s.cta.logo) {
   fs.copyFileSync(path.join(ROOT, s.cta.logoSrc), path.join(outDir, "logo.svg"));
   js.push(`tl.fromTo("#cta .brand", inUp, shown, ${at(sCta, 0.05)});`);
@@ -222,6 +228,8 @@ const out = `<!doctype html>
       .tick.no { background: var(--a1); color: #1a0d02; }
       .tick.warn { background: var(--a2); color: #1a0d02; }
       .ends { align-self: flex-start; font-size: 52px; font-weight: 900; color: #1a0d02; background: linear-gradient(90deg, var(--a1), var(--a2)); border-radius: 999px; padding: 20px 42px; }
+      .lockup { width: 600px; align-self: flex-start; }
+      #mark { position: absolute; left: 80px; top: 236px; width: 310px; opacity: 0.92; }
       .brand { display: flex; align-items: center; gap: 24px; }
       .brand img { width: 120px; height: 120px; }
       .brand span { font-family: ${head}; font-size: 72px; font-weight: 700; }
@@ -238,6 +246,7 @@ const out = `<!doctype html>
         <div id="glow2" class="glow"></div>
       </div>
 
+      ${s.brand === "rta" ? `<img id="mark" class="clip" data-start="0" data-duration="${sCta.start}" data-track-index="2" src="logo_rta_lockup.png" alt="" />` : ""}
       ${html.join("\n\n      ")}
     </div>
 

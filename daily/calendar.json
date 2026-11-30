@@ -736,6 +736,12 @@
     "site": "rn",
     "reel": "rankernest_bf-checks_v1_hb",
     "title": "Black Friday: 3 điều cần kiểm tra · kiểu B"
+   },
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "insightful_reel_v1",
+    "title": "Insightful · team analytics · motion"
    }
   ]
  },
@@ -745,8 +751,8 @@
    {
     "type": "reel",
     "site": "rta",
-    "reel": "joiin_voice_reel_b_v1_r2",
-    "title": "Joiin · POV cuối tháng (đăng lại)"
+    "reel": "bf5_deals_reel_v1",
+    "title": "Black Friday · 5 deal AI (ElevenLabs, Merlin, Pictory, NordPass, EaseUS)"
    }
   ]
  },
@@ -758,6 +764,12 @@
     "site": "rn",
     "reel": "rankernest_gifts-under100_v1_hb",
     "title": "3 món quà dưới $100 · kiểu B"
+   },
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "viktor_reel_v1",
+    "title": "Viktor · AI employee · motion"
    }
   ]
  },
@@ -780,6 +792,12 @@
  {
   "date": "2026-11-27",
   "entries": [
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "bf5_deals_reel_v1_hb",
+    "title": "Black Friday · 5 deal AI · kiểu B (18 công cụ, chỉ 5 giảm giá)"
+   },
    {
     "type": "reel",
     "site": "rn",
@@ -807,6 +825,12 @@
     "site": "rn",
     "reel": "rankernest_bf-checks_v1_hc",
     "title": "Black Friday: 3 điều cần kiểm tra · kiểu C"
+   },
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "cliptalk_reel_v1",
+    "title": "ClipTalk · AI video editor · motion"
    }
   ]
  },
@@ -816,8 +840,8 @@
    {
     "type": "reel",
     "site": "rta",
-    "reel": "pictory_bf_reel_v1_r2",
-    "title": "Cyber Monday · Pictory 50% (đăng lại, hết 2/12)"
+    "reel": "cyber_monday_reel_v1",
+    "title": "Cyber Monday · 5 deal AI còn chạy (kiểm 27/11)"
    }
   ]
  },
@@ -829,6 +853,12 @@
     "site": "rn",
     "reel": "rankernest_gifts-cleaning_v1_hb",
     "title": "Quà cho người ghét dọn nhà · kiểu B"
+   },
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "handoff_reel_v1",
+    "title": "Handoff AI · contractors · motion"
    }
   ]
  },
@@ -851,6 +881,12 @@
     "site": "rn",
     "reel": "rankernest_gifts-budget_v1_hc",
     "title": "Quà theo ngân sách · kiểu C"
+   },
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "answerthis_reel_v1",
+    "title": "AnswerThis · research · motion"
    }
   ]
  },
@@ -873,6 +909,12 @@
     "site": "rn",
     "reel": "rankernest_gifts-practical_v1_hc",
     "title": "Quà thiết thực (Rexing) · kiểu C"
+   },
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "writehuman_reel_v1",
+    "title": "WriteHuman · humanizer · motion"
    }
   ]
  },
@@ -895,6 +937,12 @@
     "site": "rn",
     "reel": "rankernest_gifts-under100_v1_hc",
     "title": "3 món quà dưới $100 · kiểu C"
+   },
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "insightful_vs_mera_reel_v1",
+    "title": "Insightful vs Mera Work · $8 vs $3 · motion"
    }
   ]
  },
@@ -917,6 +965,23 @@
     "site": "rn",
     "reel": "rankernest_gifts-wfh_v1_hc",
     "title": "Quà cho người làm việc ở nhà · kiểu C"
+   },
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "leave_tools_reel_v1",
+    "title": "Leave tools · Leavo $2.50 · motion"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "entries": [
+   {
+    "type": "reel",
+    "site": "rn",
+    "reel": "rankernest_dermsilk_v1",
+    "title": "DermSilk · is it legit? · motion"
    }
   ]
  },
@@ -928,6 +993,12 @@
     "site": "rn",
     "reel": "rankernest_gifts-cleaning_v1_hc",
     "title": "Quà cho người ghét dọn nhà · kiểu C"
+   },
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "invoicing_tools_reel_v1",
+    "title": "Invoicing tools · Billing Now $9.99 · motion"
    }
   ]
  },
@@ -938,6 +1009,12 @@
     "type": "note",
     "site": "rta",
     "text": "Video RankerToolAI mới · Chờ anh quay màn hình MentionAgent/Dropmagic (KICH_BAN_QUAY_3_VIDEO_RTA.txt)."
+   },
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "joiin_voice_reel_b_v1_r2",
+    "title": "Joiin · POV cuối tháng (đăng lại)"
    }
   ]
  },
@@ -949,6 +1026,12 @@
     "site": "rn",
     "reel": "rankernest_rexing-code_v1",
     "title": "Rexing RANKERNEST10 · motion (chỉ đăng khi rankernest.com/dashcam mở được)"
+   },
+   {
+    "type": "reel",
+    "site": "rta",
+    "reel": "higgsfield_reel_v1",
+    "title": "Higgsfield AI · 1 plan · motion"
    }
   ]
  },

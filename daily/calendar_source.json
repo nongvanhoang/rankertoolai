@@ -908,6 +908,13 @@
     "title": "Black Friday: 3 điều cần kiểm tra · kiểu B",
     "ch": "Tất cả kênh",
     "file": "rankernest_bf-checks_v1_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "insightful_reel_v1",
+    "title": "Insightful · team analytics · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
  },
@@ -917,9 +924,9 @@
    {
     "site": "rta",
     "kind": "video",
-    "file": "joiin_voice_reel_b_v1_r2",
-    "title": "Joiin · POV cuối tháng (đăng lại)",
-    "ch": "Instagram · YouTube Shorts · TikTok"
+    "file": "bf5_deals_reel_v1",
+    "title": "Black Friday · 5 deal AI (ElevenLabs, Merlin, Pictory, NordPass, EaseUS)",
+    "ch": "Tất cả kênh"
    }
   ]
  },
@@ -932,6 +939,13 @@
     "title": "3 món quà dưới $100 · kiểu B",
     "ch": "Tất cả kênh",
     "file": "rankernest_gifts-under100_v1_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "viktor_reel_v1",
+    "title": "Viktor · AI employee · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
  },
@@ -957,6 +971,13 @@
  {
   "date": "2026-11-27",
   "items": [
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "bf5_deals_reel_v1_hb",
+    "title": "Black Friday · 5 deal AI · kiểu B (18 công cụ, chỉ 5 giảm giá)",
+    "ch": "Tất cả kênh"
+   },
    {
     "site": "rn",
     "kind": "video",
@@ -987,6 +1008,13 @@
     "title": "Black Friday: 3 điều cần kiểm tra · kiểu C",
     "ch": "Tất cả kênh",
     "file": "rankernest_bf-checks_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "cliptalk_reel_v1",
+    "title": "ClipTalk · AI video editor · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
  },
@@ -996,8 +1024,8 @@
    {
     "site": "rta",
     "kind": "video",
-    "file": "pictory_bf_reel_v1_r2",
-    "title": "Cyber Monday · Pictory 50% (đăng lại, hết 2/12)",
+    "file": "cyber_monday_reel_v1",
+    "title": "Cyber Monday · 5 deal AI còn chạy (kiểm 27/11)",
     "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
@@ -1011,6 +1039,13 @@
     "title": "Quà cho người ghét dọn nhà · kiểu B",
     "ch": "Tất cả kênh",
     "file": "rankernest_gifts-cleaning_v1_hb"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "handoff_reel_v1",
+    "title": "Handoff AI · contractors · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
  },
@@ -1035,6 +1070,13 @@
     "title": "Quà theo ngân sách · kiểu C",
     "ch": "Tất cả kênh",
     "file": "rankernest_gifts-budget_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "answerthis_reel_v1",
+    "title": "AnswerThis · research · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
  },
@@ -1060,6 +1102,13 @@
     "title": "Quà thiết thực (Rexing) · kiểu C",
     "ch": "Tất cả kênh",
     "file": "rankernest_gifts-practical_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "writehuman_reel_v1",
+    "title": "WriteHuman · humanizer · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
  },
@@ -1085,6 +1134,13 @@
     "title": "3 món quà dưới $100 · kiểu C",
     "ch": "Tất cả kênh",
     "file": "rankernest_gifts-under100_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "insightful_vs_mera_reel_v1",
+    "title": "Insightful vs Mera Work · $8 vs $3 · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
  },
@@ -1110,6 +1166,25 @@
     "title": "Quà cho người làm việc ở nhà · kiểu C",
     "ch": "Tất cả kênh",
     "file": "rankernest_gifts-wfh_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "leave_tools_reel_v1",
+    "title": "Leave tools · Leavo $2.50 · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "items": [
+   {
+    "site": "rn",
+    "kind": "video",
+    "file": "rankernest_dermsilk_v1",
+    "title": "DermSilk · is it legit? · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
  },
@@ -1122,6 +1197,13 @@
     "title": "Quà cho người ghét dọn nhà · kiểu C",
     "ch": "Tất cả kênh",
     "file": "rankernest_gifts-cleaning_v1_hc"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "invoicing_tools_reel_v1",
+    "title": "Invoicing tools · Billing Now $9.99 · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
  },
@@ -1134,6 +1216,13 @@
     "title": "Video RankerToolAI mới",
     "ch": "",
     "note": "Chờ anh quay màn hình MentionAgent/Dropmagic (KICH_BAN_QUAY_3_VIDEO_RTA.txt)."
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "joiin_voice_reel_b_v1_r2",
+    "title": "Joiin · POV cuối tháng (đăng lại)",
+    "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
  },
@@ -1146,6 +1235,13 @@
     "file": "rankernest_rexing-code_v1",
     "title": "Rexing RANKERNEST10 · motion (chỉ đăng khi rankernest.com/dashcam mở được)",
     "ch": "Tất cả kênh"
+   },
+   {
+    "site": "rta",
+    "kind": "video",
+    "file": "higgsfield_reel_v1",
+    "title": "Higgsfield AI · 1 plan · motion",
+    "ch": "Instagram · YouTube Shorts · TikTok"
    }
   ]
  },

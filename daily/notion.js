@@ -125,6 +125,9 @@ async function ensurePage(post, { refresh } = {}) {
     'Số kênh': { number: post.channels.filter((c) => PROP[c]).length },
     'File video': fileProp(post.fileName, post.tgUrl),
     'Mã': { rich_text: rt(post.id) },
+    // Lịch nội dung (Trung tâm điều hành): gói đăng hằng ngày = video đã dựng xong
+    'Loại': { select: { name: /youtube.*(dài|long)|\(\d+:\d\d\)/i.test(post.title) ? 'YouTube dài' : 'Reel' } },
+    'Giai đoạn': { select: { name: '🚀 Sẵn sàng đăng' } },
   };
   const snips = []; const kids = pageChildren(post, snips);
   await uploadSnips(snips);

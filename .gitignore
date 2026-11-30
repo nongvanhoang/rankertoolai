@@ -191,3 +191,9 @@ reel_tools/music/cache/
 reel_tools/weekly_report.log
 daily/newsletters/
 daily/newsletter.log
+
+# 01/12/2026: video thô/ghi màn hình nặng (~210MB) — giữ trên máy, không đưa vào git
+Recording (Ghi màn hình)/
+doi_tac_video/raw/
+doi_tac_video/tmp/
+social_videos/merlin_mau_v1_*/*.mp4

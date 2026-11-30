@@ -1,0 +1,7 @@
+h|I made two AI models battle, in one chat.
+s1|I asked GPT for three Black Friday subject lines.
+s2|Okay. Short, clean, a bit flat.
+s3|Then I swapped to DeepSeek. Same chat.
+s4|It kept the context, got playful, and added the code I asked for.
+s5|So who wins? Comment one, or two.
+s6|I used the free plan. Full review, link in bio.

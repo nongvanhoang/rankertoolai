@@ -114,9 +114,32 @@ async function refreshCard(env, it) {
 const place = (it) => ({ chat_id: it.chat_id, ...(it.thread_id ? { message_thread_id: it.thread_id } : {}) });
 const link = (it) => `https://t.me/c/${String(it.chat_id).replace(/^-100/, "")}/${it.card_msg}${it.thread_id ? `?thread=${it.thread_id}` : ""}`;
 
+// ---------- approval buttons (TongQuan/dang_bai/tu_kiem.js duyet, 2026-11-24) ----------
+// "dy:<notion page>" ticks "✅ Duyệt" on that calendar row; "kd:" leaves it unticked.
+// Only an admin of the configured group may approve (TikTok needs the channel owner's consent).
+async function onApprove(env, q, yes, page) {
+  const answer = (text, alert) => tg(env, "answerCallbackQuery", { callback_query_id: q.id, text, show_alert: !!alert });
+  const m = q.message;
+  if (!m || String(m.chat.id) !== String(env.CHAT_ID) || !/^[0-9a-f]{32}$/.test(page || "")) return answer("Không hợp lệ", true);
+  const who = await tg(env, "getChatMember", { chat_id: m.chat.id, user_id: q.from.id });
+  if (!["creator", "administrator"].includes(who.result && who.result.status)) return answer("Chỉ chủ nhóm được duyệt", true);
+  if (yes) {
+    const r = await fetch(`https://api.notion.com/v1/pages/${page}`, {
+      method: "PATCH",
+      headers: { Authorization: `Bearer ${sec(env.NOTION_TOKEN)}`, "Notion-Version": "2022-06-28", "Content-Type": "application/json" },
+      body: JSON.stringify({ properties: { "✅ Duyệt": { checkbox: true } } }),
+    });
+    if (!r.ok) { console.log("approve", r.status, await r.text()); return answer("Notion lỗi, hãy tích trên Notion", true); }
+  }
+  await tg(env, "editMessageReplyMarkup", { chat_id: m.chat.id, message_id: m.message_id,
+    reply_markup: { inline_keyboard: [[{ text: yes ? "✅ Đã duyệt · mở Notion" : "❌ Không duyệt · mở Notion", url: `https://www.notion.so/${page}` }]] } });
+  return answer(yes ? "✅ Đã duyệt, máy đăng lúc 20:05" : "Đã ghi: không duyệt");
+}
+
 // ---------- callbacks ----------
 async function onCallback(env, q) {
   const [op, id, ch] = (q.data || "").split(":");
+  if (op === "dy" || op === "kd") return onApprove(env, q, op === "dy", id);
   const it = await getItem(env, id);
   if (!it) return tg(env, "answerCallbackQuery", { callback_query_id: q.id, text: "Không tìm thấy bài này (đã quá cũ?)" });
   let toast = "";

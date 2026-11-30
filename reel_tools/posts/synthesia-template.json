@@ -1,0 +1,53 @@
+{
+  "site": "rta",
+  "kw": "avatar",
+  "page": "review/synthesia",
+  "brandName": "Synthesia",
+  "aiAvatar": true,
+  "disclose": "link",
+  "category": "Science & Technology",
+  "tiktokTags": [
+    "AItools",
+    "AIvideo",
+    "Synthesia",
+    "worktok",
+    "HRtok"
+  ],
+  "hashtags": [
+    "Synthesia",
+    "AIVideo",
+    "AItools",
+    "CorporateTraining"
+  ],
+  "linkedinTags": [
+    "AItools",
+    "LearningAndDevelopment",
+    "HR",
+    "CorporateTraining"
+  ],
+  "xTags": [
+    "AItools"
+  ],
+  "slug": "synthesia-template",
+  "reel": "synthesia_template_reel_v1",
+  "hook": "Careful: this route rewrote our script ✍️",
+  "summary": "We pasted the same 5 sentences into a Synthesia template through its Assistant. It made an outline, then wrote a longer script scene by scene. Its newer Syren assistant kept our words exactly, so read the words before you generate.",
+  "points": [
+    "13-scene template picked",
+    "Assistant made a 4-part outline",
+    "Script rewritten and longer",
+    "Syren kept our words exactly"
+  ],
+  "caveat": "Based on one script in each route. We did not generate the final template video. Voiceover is AI-generated.",
+  "pinterest": {
+    "title": "Same Script, Two Routes: Synthesia Assistant vs Syren",
+    "board": "AI video / AI tools",
+    "alt": "Synthesia template, AI outline and rewritten scene script next to the original script",
+    "keywords": "synthesia template, ai script, training video, ai video tools, ai tools"
+  },
+  "youtubeTitle": "Careful: this Synthesia route rewrote our script",
+  "x": "Same 5 sentences, two Synthesia routes:\n\nTemplate + Assistant → outline, then a longer rewritten script.\nSyren → our words, unchanged.\n\nIf exact wording matters, read before you generate.",
+  "tiktokLine": "It changed our words ✍️",
+  "linkedin": "If your training script has been through legal or compliance, this matters.\n\nWe gave Synthesia the same five sentences through two routes.\n\n→ Template plus Assistant: it built a four-part outline, then wrote a longer script scene by scene.\n→ Syren: it kept our words exactly.\n\nNeither is wrong. A rewrite can help when you only have rough notes. But if the wording is approved, read every scene before you generate.\n\nThis is one script in each route. Plans and limits are in the first comment.",
+  "emailTitle": "Same script, two Synthesia routes"
+}

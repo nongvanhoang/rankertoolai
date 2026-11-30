@@ -1,4 +1,4 @@
-📊 Báo cáo Reels · 7 ngày đến 2026-10-19
+📊 Báo cáo Reels · 14 ngày đến 2026-10-19
 Lượt vào = người bấm link từ video; Click = bấm sang trang bán (affiliate).
 
 Theo kênh

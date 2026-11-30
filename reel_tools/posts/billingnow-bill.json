@@ -1,0 +1,47 @@
+{
+  "site": "rta",
+  "kw": "review/billing-now",
+  "kwLabel": "reviews",
+  "page": "review/billing-now",
+  "brandName": "Billing Now",
+  "disclose": "link",
+  "category": "Science & Technology",
+  "summary": "Billing Now is an invoicing and expense app with an AI assistant: type a request like \"create an invoice for John, consulting, $2,500\" and it drafts it for you to confirm. One plan covers unlimited invoices, clients and users.",
+  "caveat": "It is invoicing software, not full bookkeeping, and PayPal payments are still listed as coming soon. Footage: Billing Now's own product video.",
+  "offer": "3-day free trial, no credit card.",
+  "xTags": [
+    "invoicing",
+    "freelancers"
+  ],
+  "tiktokTags": [
+    "invoicing",
+    "freelancer",
+    "smallbusiness",
+    "aitools",
+    "techtok"
+  ],
+  "hashtags": [
+    "BillingNow",
+    "Invoicing",
+    "Freelancers",
+    "SmallBusiness"
+  ],
+  "slug": "billingnow-bill",
+  "reel": "billingnow_bill_reel_v1",
+  "hook": "Upload a bill. AI fills it in. 🧾",
+  "points": [
+    "AI reads receipt and bill photos into expenses",
+    "Invoices, estimates, credit notes and expenses in one app",
+    "$9.99 a month, unlimited users"
+  ],
+  "youtubeTitle": "Billing Now: upload a bill and let AI fill in the details",
+  "tiktokLine": "Upload a bill. AI fills it in.",
+  "pinterest": {
+    "title": "Billing Now: AI Receipt and Bill Scanning for Small Business",
+    "board": "AI productivity tools",
+    "alt": "Billing Now product video: Upload a bill. AI fills it in.",
+    "keywords": "invoicing software, ai invoicing, freelancer invoicing, small business billing, expense tracking"
+  },
+  "x": "Upload a bill. AI fills it in.\n\nBilling Now: AI invoicing, $9.99/mo, unlimited clients and users. 3-day free trial, no card.",
+  "emailTitle": "Billing Now: AI invoicing for $9.99 a month"
+}

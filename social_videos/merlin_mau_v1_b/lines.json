@@ -1,0 +1,48 @@
+{
+ "voice": "af_heart",
+ "speed": 1.1,
+ "lines": [
+  {
+   "id": "h",
+   "text": "Wait. You can swap the AI, mid chat?",
+   "file": "h.wav",
+   "dur": 2.069
+  },
+  {
+   "id": "s1",
+   "text": "I asked GPT for three Black Friday subject lines.",
+   "file": "s1.wav",
+   "dur": 3.307
+  },
+  {
+   "id": "s2",
+   "text": "Okay. Short, clean, a bit flat.",
+   "file": "s2.wav",
+   "dur": 1.941
+  },
+  {
+   "id": "s3",
+   "text": "Then I swapped to DeepSeek. Same chat.",
+   "file": "s3.wav",
+   "dur": 2.219
+  },
+  {
+   "id": "s4",
+   "text": "It kept the context, got playful, and added the code I asked for.",
+   "file": "s4.wav",
+   "dur": 3.648
+  },
+  {
+   "id": "s5",
+   "text": "So who wins? Comment one, or two.",
+   "file": "s5.wav",
+   "dur": 1.963
+  },
+  {
+   "id": "s6",
+   "text": "I used the free plan. Full review, link in bio.",
+   "file": "s6.wav",
+   "dur": 2.88
+  }
+ ]
+}
