@@ -5,8 +5,15 @@
     <link>https://rankertoolai.com/</link>
     <description>Hands-on reviews, comparisons and best-of guides for AI tools.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://rankertoolai.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SharpAPI Review 2026: We Ran 19 Real API Jobs (Results &amp; Pricing)</title>
+      <link>https://rankertoolai.com/review/sharpapi/</link>
+      <guid isPermaLink="true">https://rankertoolai.com/review/sharpapi/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>SharpAPI review 2026 with hands-on results: 19 real jobs across sentiment, translation, proofreading, SEO tags and product copy. 14-day trial with 100,000 words, Build $50/mo.</description>
+    </item>
     <item>
       <title>Merlin AI Alternatives (2026): Monica, Sider, HARPA Compared</title>
       <link>https://rankertoolai.com/alternatives/merlin-ai/</link>
@@ -419,13 +426,6 @@
       <guid isPermaLink="true">https://rankertoolai.com/review/writehuman/</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
       <description>WriteHuman review 2026: AI humanizer, AI detector and image detector. Free plan (3 requests/mo); paid from $12/mo billed yearly or $20 monthly.</description>
-    </item>
-    <item>
-      <title>Algomo Review 2026: AI Website Agent, Free Plan &amp; Pricing</title>
-      <link>https://rankertoolai.com/review/algomo/</link>
-      <guid isPermaLink="true">https://rankertoolai.com/review/algomo/</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Algomo review 2026: an AI agent for your website that answers visitors from live data, books meetings and hands off to your team. Free plan with 100 credits; Business from $50/mo.</description>
     </item>
   </channel>
 </rss>
