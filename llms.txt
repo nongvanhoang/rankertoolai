@@ -14,6 +14,7 @@
 - [30 Days Tracking AI Citations](https://rankertoolai.com/blog/30-days-tracking-ai-citations/): What got our own pages cited by ChatGPT, Perplexity and Google AI over a month.
 
 ## Best-of lists
+- [Best AI Detectors](https://rankertoolai.com/best/ai-detectors/): Winston AI, GPTZero, Originality.ai and AIDetector.cx compared on free limits, price, image checks and plagiarism.
 - [Best Etsy Seller Tools](https://rankertoolai.com/best/etsy-seller-tools/): EverBee, eRank, Alura, Sale Samurai and Marmalead compared on price, free plans and sales data.
 - [Best AI Tools for Shopify Dropshipping](https://rankertoolai.com/best/ai-shopify-tools/): Store builders, product page tools and sourcing tools compared.
 - [Best GEO Tools](https://rankertoolai.com/best/geo-tools/): AI visibility trackers compared, with results from our own tracking.
