@@ -14,6 +14,7 @@
 - [30 Days Tracking AI Citations](https://rankertoolai.com/blog/30-days-tracking-ai-citations/): What got our own pages cited by ChatGPT, Perplexity and Google AI over a month.
 
 ## Best-of lists
+- [Best Etsy Seller Tools](https://rankertoolai.com/best/etsy-seller-tools/): EverBee, eRank, Alura, Sale Samurai and Marmalead compared on price, free plans and sales data.
 - [Best AI Tools for Shopify Dropshipping](https://rankertoolai.com/best/ai-shopify-tools/): Store builders, product page tools and sourcing tools compared.
 - [Best GEO Tools](https://rankertoolai.com/best/geo-tools/): AI visibility trackers compared, with results from our own tracking.
 - [Best AI Writing Tools](https://rankertoolai.com/best/ai-writing-tools/): Writing assistants compared and ranked.
@@ -33,6 +34,7 @@
 - [GearUP Booster Alternatives](https://rankertoolai.com/alternatives/gearup-booster/): Other game boosters and VPN-style tools compared on price and trial.
 - [Merlin AI Pricing](https://rankertoolai.com/pricing/merlin-ai/): Is Merlin AI free, Pro and Teams prices, yearly cost, and current coupon.
 - [Jasper Review](https://rankertoolai.com/review/jasper/): AI marketing writing.
+- [EverBee Review](https://rankertoolai.com/review/everbee/): Etsy product research with estimated sales, keyword data and pricing.
 - [SharpAPI Review](https://rankertoolai.com/review/sharpapi/): AI API endpoints that return JSON, with results from 19 real jobs on the trial.
 
 ## Comparisons
