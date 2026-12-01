@@ -34,6 +34,8 @@
 - [GearUP Booster Alternatives](https://rankertoolai.com/alternatives/gearup-booster/): Other game boosters and VPN-style tools compared on price and trial.
 - [Merlin AI Pricing](https://rankertoolai.com/pricing/merlin-ai/): Is Merlin AI free, Pro and Teams prices, yearly cost, and current coupon.
 - [Jasper Review](https://rankertoolai.com/review/jasper/): AI marketing writing.
+- [Winston AI Review](https://rankertoolai.com/review/winston-ai/): AI text, image and deepfake detector with plagiarism checks; plans and limits.
+- [Cassidy AI Review](https://rankertoolai.com/review/cassidy/): AI agents and workflows built on company documents; plan limits and security.
 - [EverBee Review](https://rankertoolai.com/review/everbee/): Etsy product research with estimated sales, keyword data and pricing.
 - [SharpAPI Review](https://rankertoolai.com/review/sharpapi/): AI API endpoints that return JSON, with results from 19 real jobs on the trial.
 
