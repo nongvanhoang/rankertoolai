@@ -90,5 +90,24 @@ https://www.rankertoolai.com/* https://rankertoolai.com/:splat 301
 /writesonic-vs-semrush.html /review/writesonic/ 301
 /surferseo-vs-ahrefs.html /review/surfer-seo/ 301
 
+# GSC 404 export 2026-12-03: 99 URLs still 404. Same rule as above - only URLs with a
+# genuinely equivalent LIVE + INDEXABLE page are redirected. Pruned reviews (noindex or
+# deleted on purpose), junk paths (/api/, /wp-admin/*, /login, /reviews//N, /blog/test.html)
+# stay 404 on purpose.
+/reviews/index.html /review/ 301
+/best-ai-tools /best/ 301
+/best-ai-tools-2026 /best/ 301
+/best-ai-tools/writers /best/ai-writing-tools/ 301
+/blog/best-ai-image-generators.html /blog/best-free-ai-image-generators/ 301
+/best//image-generation /blog/best-free-ai-image-generators/ 301
+/surferseo-is-worth-it.html /review/surfer-seo/ 301
+/surferseo-coupon.html /review/surfer-seo/ 301
+/surferseo-discount.html /review/surfer-seo/ 301
+/se-ranking-is-worth-it.html /review/se-ranking/ 301
+/se-ranking-pricing.html /review/se-ranking/ 301
+/se-ranking-affiliate-program.html /review/se-ranking/ 301
+/se-ranking-lifetime-deal.html /review/se-ranking/ 301
+/directory /review/ 301
+
 # 404 fallback
 /*  /404.html  404
