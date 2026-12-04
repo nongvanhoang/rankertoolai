@@ -53,12 +53,6 @@
     "tier": "WATCH",
     "vertical_or_category": "AI personal assistant via SMS/calls (invite-only)"
   },
-  "LLM Pulse": {
-    "first_reported": "2026-10-05",
-    "last_reported": "2026-10-05",
-    "tier": "HOT",
-    "vertical_or_category": "AI visibility / GEO-AEO tracking (theo doi thuong hieu tren ChatGPT, Perplexity, Google AI Mode)"
-  },
   "Lindy AI": {
     "first_reported": "2026-10-22",
     "last_reported": "2026-10-22",
@@ -94,6 +88,12 @@
     "last_reported": "2026-11-20",
     "tier": "HOA_HONG_CAO",
     "vertical_or_category": "SEO/AEO tool"
+  },
+  "RightBlogger": {
+    "first_reported": "2026-12-05",
+    "last_reported": "2026-12-05",
+    "tier": "HOA_HONG_CAO",
+    "vertical_or_category": "AI blog-writing SaaS (50% hoa hong moi khach, cookie 60 ngay qua Rewardful, EST ~$29.5/don tinh than trong 1 thang dau tren goi Solo $59/mo)"
   },
   "Robofy": {
     "first_reported": "2026-10-12",
