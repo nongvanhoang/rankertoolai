@@ -4,6 +4,9 @@
 # Playbook hub has no index page - send /playbook to the 2026 playbook
 /playbook  /playbook/ai-tools-stack-playbook-2026/ 301
 /playbook/ /playbook/ai-tools-stack-playbook-2026/ 301
+# 4/12: TikTok khong cho link bio -> chu thich ghi rankertoolai.com/tiktok (do luot tu TikTok)
+/tiktok  /links/?utm_source=tiktok&utm_medium=caption&utm_campaign=reel_video&utm_content=caption 302
+/tiktok/ /links/?utm_source=tiktok&utm_medium=caption&utm_campaign=reel_video&utm_content=caption 302
 # WWW to apex redirect
 https://www.rankertoolai.com/* https://rankertoolai.com/:splat 301
 
