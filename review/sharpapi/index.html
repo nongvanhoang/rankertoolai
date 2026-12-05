@@ -211,6 +211,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="review-layout">
 
     <article>
+      <!-- LOOP_CLIP -->
+      <figure class="loop-clip" style="margin:1.5rem 0 1.75rem;">
+        <p style="margin:0 0 .5rem;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#94a3b8;">See SharpAPI in action</p>
+        <video autoplay muted loop playsinline preload="metadata" poster="/assets/videos/sharpapi-loop-poster.jpg" width="960" height="540" style="width:100%;height:auto;border-radius:12px;border:1px solid rgba(255,255,255,0.1);background:#05070d;" aria-label="SharpAPI sentiment demo">
+          <source src="/assets/videos/sharpapi-loop.mp4" type="video/mp4">
+        </video>
+        <figcaption style="font-size:.85rem;color:#94a3b8;margin-top:.55rem;line-height:1.55;">Our own run (29 Nov 2026): SharpAPI's public live demo scoring a mixed product review, no signup needed. <a href="/go/sharpapi/" rel="nofollow sponsored" target="_blank" style="color:#f97316;font-weight:700;white-space:nowrap;">Try SharpAPI &rarr;</a> <span style="font-size:.75rem;opacity:.7;">(affiliate link)</span></figcaption>
+      </figure>
+      <!-- /LOOP_CLIP -->
       <div class="verdict-box" id="verdict">
         <h2 class="hl3">Our Verdict</h2>
         <p>SharpAPI is a set of ready-made AI endpoints that return clean JSON, so a developer can add things like review sentiment, translation or product categorization without writing prompts or parsing free-form model output. We tested it ourselves: 19 jobs across 18 endpoints used 2,210 of the trial's 100,000 words, about 116 words per job, and every job had its result ready at our first status check, roughly 6 seconds after we sent it. The structured endpoints were the strongest. Product review sentiment returned not just positive or negative but per-topic sentiment, a loyalty signal and a recommended action; the proofreader fixed all six errors in our test sentence; Vietnamese and Spanish translations kept the meaning and numbers intact; and the AI-text detector scored buzzword marketing copy at 75% likely AI versus 10% for our own plain review text. The generative endpoints were weaker out of the box. With a 120-word limit, the product description came back as a single 20-word sentence; a 30-word summary came back as four words; and the SEO tag generator wrote the meta description in the vendor's voice ("Try our AI voice") with empty Open Graph URL and image fields, so you will need the context parameter and some post-processing. Pricing is per word: the Build plan is $50 a month for 250,000 words, about $0.20 per 1,000 words, with a $0.01 minimum per AI job. For developers who need predictable JSON for classification, moderation or translation, SharpAPI is worth trying on the free trial; for long-form copy, a general model with your own prompt will give you more control.</p>
