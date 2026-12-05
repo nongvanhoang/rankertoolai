@@ -389,5 +389,23 @@ if(location.search.indexOf("subscribed=1")!==-1){var ok=nf.parentNode.querySelec
 </footer>
 <script src="/assets/js/main.js?v=20261128h2"></script>
 <script src="/assets/js/cookie-consent.js" defer></script>
+<div class="rt-sticky" id="rt-sticky" role="complementary" aria-label="Speechify offer">
+  <span class="rt-sticky-txt"><strong>Speechify</strong> &mdash; follow along on the free plan</span>
+  <a href="/go/speechify/" class="rt-sticky-btn" rel="nofollow sponsored" target="_blank">Open Speechify Free &rarr;</a>
+  <button type="button" class="rt-sticky-x" aria-label="Close">&times;</button>
+</div>
+<style>
+.rt-sticky{position:fixed;left:0;right:0;bottom:0;z-index:100;display:flex;align-items:center;justify-content:center;gap:1rem;padding:.75rem 1rem;background:linear-gradient(90deg,#1a0a2e,#240d38);border-top:1px solid rgba(139,92,246,.3);transform:translateY(100%);transition:transform .3s ease}
+.rt-sticky.on{transform:translateY(0)}
+.rt-sticky-txt{font-size:.875rem;color:#94a3b8}.rt-sticky-txt strong{color:#f1f5f9}
+.rt-sticky-btn{flex-shrink:0;padding:.55rem 1.3rem;background:linear-gradient(135deg,#8b5cf6,#7c3aed);color:#fff!important;font-weight:700;border-radius:8px;text-decoration:none!important;font-size:.875rem;white-space:nowrap}
+.rt-sticky-x{background:none;border:0;color:#64748b;font-size:1.3rem;cursor:pointer;line-height:1;padding:0 .25rem}
+@media(max-width:560px){.rt-sticky-txt{font-size:.78rem}}
+</style>
+<script>
+(function(){var s=document.getElementById('rt-sticky');if(!s)return;var closed=false;
+s.querySelector('.rt-sticky-x').addEventListener('click',function(){closed=true;s.classList.remove('on');document.body.style.paddingBottom='';});
+window.addEventListener('scroll',function(){if(closed)return;var on=window.scrollY>500&&(window.innerHeight+window.scrollY)<document.body.scrollHeight-250;s.classList.toggle('on',on);document.body.style.paddingBottom=on?'64px':'';},{passive:true});})();
+</script>
 </body>
 </html>
