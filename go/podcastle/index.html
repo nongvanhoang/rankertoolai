@@ -10,12 +10,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 
   <meta charset="UTF-8">
-  <title>Redirecting to Podcastle | RankerToolAI</title>
+  <title>Redirecting to Async (formerly Podcastle) | RankerToolAI</title>
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://rankertoolai.com/go/podcastle/">
-
-  <!-- GA4 + Google Ads on redirect page -->
-  <script async src="/assets/js/pint.js"></script>
   
   
   <!-- ═══ ANALYTICS & ADS TRACKING ═══ -->
@@ -75,31 +72,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-  <p>Redirecting you to <a href="https://podcastle.ai/" rel="nofollow">Podcastle</a>...</p>
-
-    <script>
+  <p>Redirecting you to <a href="https://async.com/?ref=ztjlnty" rel="nofollow sponsored">Async</a>...</p>
+  <script>
     (function() {
-      var tool = document.title.match(/Redirecting to (.+?) \|/)?.[1] || '';
-      var ref  = document.referrer ? new URL(document.referrer).pathname : 'direct';
+      var ref = document.referrer ? new URL(document.referrer).pathname : 'direct';
       var params = new URLSearchParams(window.location.search);
-      var subid  = params.get('ref') || ref.replace(/\//g,'_').replace(/^_|_$/g,'') || 'direct';
-
+      var subid = params.get('ref') || ref.replace(/\//g,'_').replace(/^_|_$/g,'') || 'direct';
       if (typeof gtag !== 'undefined') {
-        dataLayer.push({event:'affiliate_click',tool:        document.querySelector('[data-tool]')?.dataset.tool || subid,
-          source_path: ref,
-          sub_id:      subid,
-          utm_source:  params.get('utm_source') || '',
-          utm_medium:  params.get('utm_medium') || '',});
+        dataLayer.push({event:'affiliate_click',tool: 'async', source_path: ref, sub_id: subid});
       }
-
-      var destEl = document.querySelector('a[href]');
-      if (!destEl) return;
-      var dest = new URL(destEl.href);
-      ['utm_source','utm_medium','utm_campaign','utm_content','gclid'].forEach(function(k){
+      var dest = new URL('https://async.com/?ref=ztjlnty');
+      ['utm_source','utm_medium','utm_campaign'].forEach(function(k) {
         if (params.has(k)) dest.searchParams.set(k, params.get(k));
       });
-      dest.searchParams.set('ref', subid);
-
       setTimeout(function(){ window.location.replace(dest.toString()); }, 280);
     })();
   </script>
