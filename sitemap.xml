@@ -1221,6 +1221,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://rankertoolai.com/review/simplybook/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://rankertoolai.com/review/async/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>

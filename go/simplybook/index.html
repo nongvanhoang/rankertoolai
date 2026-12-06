@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5Z86G265');</script>
+<!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8">
+  <title>Redirecting to SimplyBook.me | RankerToolAI</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://rankertoolai.com/go/simplybook/">
+  
+  
+  <!-- ═══ ANALYTICS & ADS TRACKING ═══ -->
+  <!-- Google tag (gtag.js) — GA4 + Google Ads -->
+  <script>
+
+    // Conversion: affiliate click (fires when user clicks /go/ link)
+    document.addEventListener('DOMContentLoaded', function() {
+      // Forward this page's own UTM/gclid params onto /go/ links so Ad
+      // campaign attribution survives the hop from landing page to the
+      // affiliate redirect (the /go/ pages already read+forward these,
+      // but nothing was putting them on the /go/ href before this).
+      var passKeys = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid'];
+      var incoming = new URLSearchParams(window.location.search);
+      document.querySelectorAll('a[href*="/go/"]').forEach(function(el) {
+        el.addEventListener('click', function() {
+          try {
+            var dest = new URL(el.href, window.location.href);
+            passKeys.forEach(function(k) {
+              if (incoming.has(k) && !dest.searchParams.has(k)) dest.searchParams.set(k, incoming.get(k));
+            });
+            el.href = dest.toString();
+          } catch (e) {}
+
+          var _tool = (el.href.split('/go/')[1] || '').split(/[?#]/)[0].replace(/\//g,'') || 'unknown';
+          var _comm = (window.AFFILIATE_COMMISSIONS && window.AFFILIATE_COMMISSIONS[_tool]) || {value:1.0,currency:'USD'};
+          dataLayer.push({
+            event: 'affiliate_click',
+            tool: _tool,
+            page: window.location.pathname,
+            value: _comm.value,
+            currency: _comm.currency
+          });
+        });
+      });
+
+      // Conversion: 60-second engaged page view
+      setTimeout(function() {
+        dataLayer.push({event: 'engaged_60s'});
+      }, 60000);
+    });
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window,document,"clarity","script","x97zf4vn2v");
+  </script>
+  <!-- ══════════════════════════════════ -->
+  </head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5Z86G265"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+  <p>Redirecting you to <a href="https://simplybook.me/?red=ranker" rel="nofollow sponsored">SimplyBook.me</a>...</p>
+  <script>
+    (function() {
+      var ref = document.referrer ? new URL(document.referrer).pathname : 'direct';
+      var params = new URLSearchParams(window.location.search);
+      var subid = params.get('ref') || ref.replace(/\//g,'_').replace(/^_|_$/g,'') || 'direct';
+      if (typeof gtag !== 'undefined') {
+        dataLayer.push({event:'affiliate_click',tool: 'simplybook', source_path: ref, sub_id: subid});
+      }
+      var dest = new URL('https://simplybook.me/?red=ranker');
+      ['utm_source','utm_medium','utm_campaign'].forEach(function(k) {
+        if (params.has(k)) dest.searchParams.set(k, params.get(k));
+      });
+      setTimeout(function(){ window.location.replace(dest.toString()); }, 280);
+    })();
+  </script>
+</body>
+</html>
