@@ -114,3 +114,44 @@ https://www.rankertoolai.com/* https://rankertoolai.com/:splat 301
 
 # 404 fallback
 /*  /404.html  404
+
+# 2026-12-07 GSC 404 cleanup: only true-equivalent targets (39 rules)
+/writesonic-lifetime-deal /review/writesonic/ 301
+/writesonic-best-features /review/writesonic/ 301
+/writesonic-alternatives /review/writesonic/ 301
+/surferseo-is-worth-it /review/surfer-seo/ 301
+/surferseo-coupon /review/surfer-seo/ 301
+/surferseo-discount /review/surfer-seo/ 301
+/surferseo-alternatives /compare/neuronwriter-vs-surfer-seo/ 301
+/se-ranking-is-worth-it /review/se-ranking/ 301
+/se-ranking-pricing /review/se-ranking/ 301
+/se-ranking-affiliate-program /review/se-ranking/ 301
+/se-ranking-lifetime-deal /coupons/se-ranking/ 301
+/se-ranking-discount /coupons/se-ranking/ 301
+/se-ranking-alternatives /alternatives/se-ranking/ 301
+/mangools-discount /pricing/mangools/ 301
+/mangools-alternatives /alternatives/mangools/ 301
+/comparisons/chatgpt-vs-gemini /compare/chatgpt-vs-gemini/ 301
+/comparisons/gemini-vs-chatgpt-seo.html /compare/chatgpt-vs-gemini/ 301
+/comparisons/gemini-vs-chatgpt-seo /compare/chatgpt-vs-gemini/ 301
+/comparisons/jasper-vs-copyai.html /alternatives/jasper/ 301
+/comparisons/jasper-vs-copyai /alternatives/jasper/ 301
+/comparisons/midjourney-vs-flux.html /alternatives/midjourney/ 301
+/comparisons/midjourney-vs-flux /alternatives/midjourney/ 301
+/compare/notion-vs-clickup /alternatives/notion/ 301
+/compare/notion-vs-clickup/ /alternatives/notion/ 301
+/reviews/index /review/ 301
+/reviews/midjourney-review /alternatives/midjourney/ 301
+/reviews/midjourney-review/ /alternatives/midjourney/ 301
+/reviews/midjourney-review.html /alternatives/midjourney/ 301
+/reviews/notion-ai-review /alternatives/notion/ 301
+/blog/ai-tools-for-students /best/ai-tools-for-students/ 301
+/blog/best-ai-image-generators /blog/best-free-ai-image-generators/ 301
+/blog/best-ai-writing-tools /best/ai-writing-tools/ 301
+/blog/ai-tools-for-content-creators /best/ai-writing-tools/ 301
+/blog/best-ai-tools-for-bloggers /best/ai-writing-tools/ 301
+/blog/best-ai-for-small-business /blog/ai-tools-for-small-business/ 301
+/review/invideo-ai/ /compare/pictory-vs-invideo/ 301
+/review/invideo-ai /compare/pictory-vs-invideo/ 301
+/guides/best-crm-tools-for-growth-teams /review/hubspot/ 301
+/guides/best-crm-tools-for-growth-teams/ /review/hubspot/ 301
