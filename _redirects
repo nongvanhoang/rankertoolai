@@ -9,6 +9,16 @@
 /tiktok/ /links/?utm_source=tiktok&utm_medium=caption&utm_campaign=reel_video&utm_content=caption 302
 # WWW to apex redirect
 https://www.rankertoolai.com/* https://rankertoolai.com/:splat 301
+/blog/ai-tools-for-students /best/ai-tools-for-students/ 301
+/blog/best-ai-image-generators /blog/best-free-ai-image-generators/ 301
+/blog/best-ai-writing-tools /best/ai-writing-tools/ 301
+/blog/ai-tools-for-content-creators /best/ai-writing-tools/ 301
+/blog/best-ai-tools-for-bloggers /best/ai-writing-tools/ 301
+/blog/best-ai-for-small-business /blog/ai-tools-for-small-business/ 301
+/review/invideo-ai/ /compare/pictory-vs-invideo/ 301
+/review/invideo-ai /compare/pictory-vs-invideo/ 301
+/guides/best-crm-tools-for-growth-teams /review/hubspot/ 301
+/guides/best-crm-tools-for-growth-teams/ /review/hubspot/ 301
 
 # Trailing slash normalization
 /review  /review/  301
@@ -145,13 +155,3 @@ https://www.rankertoolai.com/* https://rankertoolai.com/:splat 301
 /reviews/midjourney-review/ /alternatives/midjourney/ 301
 /reviews/midjourney-review.html /alternatives/midjourney/ 301
 /reviews/notion-ai-review /alternatives/notion/ 301
-/blog/ai-tools-for-students /best/ai-tools-for-students/ 301
-/blog/best-ai-image-generators /blog/best-free-ai-image-generators/ 301
-/blog/best-ai-writing-tools /best/ai-writing-tools/ 301
-/blog/ai-tools-for-content-creators /best/ai-writing-tools/ 301
-/blog/best-ai-tools-for-bloggers /best/ai-writing-tools/ 301
-/blog/best-ai-for-small-business /blog/ai-tools-for-small-business/ 301
-/review/invideo-ai/ /compare/pictory-vs-invideo/ 301
-/review/invideo-ai /compare/pictory-vs-invideo/ 301
-/guides/best-crm-tools-for-growth-teams /review/hubspot/ 301
-/guides/best-crm-tools-for-growth-teams/ /review/hubspot/ 301
