@@ -47,12 +47,6 @@
     "tier": "WATCH",
     "vertical_or_category": "AI video/image generation (UGC ads, viral social video effects)"
   },
-  "Instinct": {
-    "first_reported": "2026-09-02",
-    "last_reported": "2026-10-13",
-    "tier": "WATCH",
-    "vertical_or_category": "AI personal assistant via SMS/calls (invite-only)"
-  },
   "Lindy AI": {
     "first_reported": "2026-10-22",
     "last_reported": "2026-10-22",
@@ -153,5 +147,11 @@
     "siift": {
       "last_reminded": "2026-09-30"
     }
+  },
+  "Kilo Code": {
+    "vertical_or_category": "AI coding agent",
+    "tier": "HOA_HONG_CAO",
+    "first_reported": "2026-12-13",
+    "last_reported": "2026-12-13"
   }
 }
