@@ -87,7 +87,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"></noscript>
-  <link rel="stylesheet" href="/assets/css/base.css?v=20261128h2">
+  <link rel="stylesheet" href="/assets/css/base.css?v=20261213">
   <style>
     /* ══════════════════════════════════════════════
        HERO — Neon Dark Tech (matching brand image)
@@ -668,6 +668,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .section { padding: 4rem 0; }
     .section-alt { background: rgba(0,0,0,0.2); }
     .compare-list { display: flex; flex-direction: column; gap: 0.75rem; }
+    @media (max-width: 767px) {
+      .compare-two { grid-template-columns: 1fr !important; gap: 2.5rem !important; }
+      .compare-two > * { min-width: 0; }
+      .stats-strip { display: grid !important; grid-template-columns: 1fr 1fr; gap: 1.25rem 1rem !important; }
+      .stats-strip > div[style*="width:1px"] { display: none; }
+      .float-icon { display: none; }
+    }
     .compare-item {
       display: flex;
       align-items: center;
@@ -1052,7 +1059,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ── STATS BAR ──────────────────────────────────────────── -->
 <div style="background:rgba(255,255,255,0.03);border-top:1px solid rgba(255,255,255,0.05);border-bottom:1px solid rgba(255,255,255,0.05);">
   <div class="container">
-    <div style="display:flex;align-items:center;justify-content:center;gap:3rem;padding:1.1rem 0;flex-wrap:wrap;">
+    <div class="stats-strip" style="display:flex;align-items:center;justify-content:center;gap:3rem;padding:1.1rem 0;flex-wrap:wrap;">
       <div style="text-align:center;">
         <div class="stat-num" data-target="93" data-suffix="" style="font-size:1.6rem;font-weight:900;background:linear-gradient(135deg,#f97316,#fbbf24);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">93</div>
         <div style="font-size:0.7rem;color:var(--color-text-muted);font-weight:600;letter-spacing:0.05em;">AI TOOLS REVIEWED</div>
@@ -1630,7 +1637,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ── TOP COMPARISONS ─────────────────────────────────────── -->
 <section class="section">
   <div class="container">
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:start;">
+    <div class="compare-two" style="display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:start;">
 
       <div>
         <div class="section-header">
